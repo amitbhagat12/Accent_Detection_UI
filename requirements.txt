@@ -1,0 +1,32 @@
+# Pinned versions that were installed and tested together (December 2026).
+# Python 3.10 - 3.13. Install with:  pip install -r requirements.txt
+
+# Workflow: connects the 6 agents into a graph
+langgraph==1.2.25
+
+# Downloading videos (YouTube, Loom, ...). YouTube changes often: if downloads
+# break, run  pip install -U yt-dlp  to get the newest version.
+yt-dlp==2026.12.6
+
+# Speech-to-text (Whisper "small", runs on CPU)
+faster-whisper==1.2.1
+
+# Accent model (Jzuluaga/accent-id-commonaccent_ecapa) and the PyTorch it runs on.
+# torch and torchaudio must have the SAME version number.
+speechbrain==1.1.2
+torch==2.8.0
+torchaudio==2.8.0
+
+# Audio as numbers, and reading/writing WAV files
+numpy==2.2.6
+soundfile==0.14.0
+
+# Web app
+streamlit==1.68.0
+
+# Tests
+pytest==9.2.0
+
+# Not Python packages (install separately, see README.md):
+#   ffmpeg  - extracts audio from video
+#   Ollama  - runs the local qwen2.5:7b model

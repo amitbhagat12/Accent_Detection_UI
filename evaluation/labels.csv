@@ -1,0 +1,24 @@
+# One clip per line:  source,true_accent[,ref_transcript]
+#   source        = YouTube/Loom/.mp4 URL or a path to a local audio/video file
+#   true_accent   = American, Canadian, British, Scottish, Welsh, Irish, Australian,
+#                   New Zealand, Indian, ... (or the model labels: us, england, ...)
+#   ref_transcript= optional, a correct transcript, only needed for the Whisper WER check
+# Lines starting with # are ignored.
+#
+# Starter set: public speeches by people with well-documented accents (2 per accent where possible).
+# Labels reflect the speaker's native accent; check each link still works. Add more (5+ per accent is better).
+source,true_accent,ref_transcript
+https://www.youtube.com/watch?v=jJfGx4G8tjo,American,
+https://www.youtube.com/watch?v=LjPrX2H7YeA,American,
+https://www.youtube.com/watch?v=13ImxYuB4d4,Canadian,
+https://www.youtube.com/watch?v=bnA-ybB_wJM,Canadian,
+https://www.youtube.com/watch?v=ihhzCCsWJSw,British,
+https://www.youtube.com/watch?v=M5jNR7CANhs,British,
+https://www.youtube.com/watch?v=IRsEshMJ7xU,Scottish,
+https://www.youtube.com/watch?v=RPz1M-MKGtw,Scottish,
+https://www.youtube.com/watch?v=_Z2Z0bgtYlw,Irish,
+https://www.youtube.com/watch?v=7H0kkQSMwzk,Irish,
+https://www.youtube.com/watch?v=ihd7ofrwQX0,Australian,
+https://www.youtube.com/watch?v=7xbcXNQ7Xdo,New Zealand,
+https://www.youtube.com/watch?v=RrzZFGs0qSA,New Zealand,
+https://www.youtube.com/watch?v=mCgBQFhQGf0,Indian,

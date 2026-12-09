@@ -1,0 +1,93 @@
+Accent Detection - Important Results
+Successful app runs are appended below.
+
+============================================================
+Date: 2026-12-08 10:20:55 India Standard Time
+Video title: The Captain Mindset - MS Dhoni Life-Changing Motivational Speech (english)
+YouTube link / source: https://www.youtube.com/watch?v=RZyvFUW420Y&t=57s
+Top 3 accents:
+  1. Indian / South Asian: 100.0%
+  2. American: 0.1%
+  3. Scottish: 0.0%
+
+============================================================
+Date: 2026-12-08 10:42:58 India Standard Time
+Video title: Sugata Mitra, The School in the Cloud
+YouTube link / source: https://www.youtube.com/watch?v=5ZKfARymgoA
+Top 3 accents:
+  1. British (England): 58.8%
+  2. Indian / South Asian: 25.3%
+  3. Scottish: 6.7%
+
+============================================================
+Date: 2026-12-09 13:42:39 India Standard Time
+Video title: Sugata Mitra, The School in the Cloud
+YouTube link / source: https://www.youtube.com/watch?v=5ZKfARymgoA
+Top 3 accents:
+  1. British (England): 58.8%
+  2. Indian / South Asian: 25.3%
+  3. Scottish: 6.7%
+
+============================================================
+Date: 2026-12-09 14:04:25 India Standard Time
+Video title: Sugata Mitra, The School in the Cloud
+YouTube link / source: https://www.youtube.com/watch?v=5ZKfARymgoA
+Top 3 accents:
+  1. British (England): 58.8%
+  2. Indian / South Asian: 25.3%
+  3. Scottish: 6.7%
+
+============================================================
+Date: 2026-12-09 20:41:22 India Standard Time
+Video title: 2026 February 10 BBC 2-minute World News Audio
+YouTube link / source: https://www.youtube.com/watch?v=OcnHN6x9duo
+Top 3 accents:
+  1. British (England): 99.9%
+  2. Canadian: 0.1%
+  3. Scottish: 0.1%
+
+============================================================
+Date: 2026-12-09 20:47:34 India Standard Time
+Video title: 2026 February 10 BBC 2-minute World News Audio
+YouTube link / source: https://www.youtube.com/watch?v=OcnHN6x9duo
+Top 3 accents:
+  1. British (England): 99.9%
+  2. Canadian: 0.1%
+  3. Scottish: 0.1%
+
+============================================================
+Date: 2026-12-09 21:53:41 India Standard Time
+Video title: 2026 February 10 BBC 2-minute World News Audio
+YouTube link / source: https://www.youtube.com/watch?v=OcnHN6x9duo
+Top 3 accents:
+  1. British (England): 99.9%
+  2. Canadian: 0.1%
+  3. Scottish: 0.1%
+
+============================================================
+Date: 2026-12-09 22:03:45 India Standard Time
+Video title: South African Parliament erupts in laughter as Minister Majodina struggle to say "conscientiously"
+YouTube link / source: https://www.youtube.com/watch?v=1XIU7YoHWfY
+Top 3 accents:
+  1. British (England): 69.9%
+  2. Canadian: 17.3%
+  3. Scottish: 3.7%
+
+============================================================
+Date: 2026-12-09 22:31:19 India Standard Time
+Video title: Filipino/Tagalog Conversation: part 1 - Learn Filipino through cartoons (with audio and subtitles)
+YouTube link / source: https://www.youtube.com/watch?v=QmvUPakReq0
+Top 3 accents:
+  1. Singaporean: 64.9%
+  2. Bermudian: 14.3%
+  3. Malaysian: 8.8%
+
+============================================================
+Date: 2026-12-10 01:51:09 IST
+Video title: How to start a movement | Derek Sivers
+YouTube link / source: https://www.youtube.com/watch?v=V74AxCqOTvg
+Top 3 accents:
+  1. American: 80.5%
+  2. British (England): 16.8%
+  3. Australian: 1.2%
+
